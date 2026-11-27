@@ -1,0 +1,19 @@
+# queue-aware-devtools-catalog
+
+> A Python service that aggregates developer-tool listings and queues each accepted source.
+
+## What this repository proves
+
+User outcome: A runnable source collector that turns accepted listings into independent queue messages.
+Use case: developer listings
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `INFRAI_API_KEY`
+
+Infrai capabilities used: web.search, web.scrape, queue.publish
+Runnable entry points: see README.md
+Verification sources: `tests/test_devtools_aggregate.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
